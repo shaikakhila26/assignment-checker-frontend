@@ -1,6 +1,6 @@
 # 🎓 Gradient – AI-Powered Assignment Evaluation Platform
 
-Gradient is a modern AI-powered assignment evaluation platform that simplifies classroom management, assignment submissions, AI-assisted grading, plagiarism detection, and performance tracking for both teachers and students.
+Gradient is a modern AI-powered assignment evaluation and classroom management platform that simplifies classroom management, assignment submissions, AI-assisted grading, plagiarism detection, and performance tracking for both teachers and students.
 
 Built with React, Vite, and Tailwind CSS, the platform provides an intuitive and responsive interface for managing academic workflows efficiently.
 
@@ -8,10 +8,11 @@ Built with React, Vite, and Tailwind CSS, the platform provides an intuitive and
 
 ## 🔗 Project Links
 
-- Frontend Repository: https://github.com/shaikakhila26/assignment-checker-frontend
-- Backend Repository: https://github.com/shaikakhila26/assignment-checker-backend
-- Live Demo: https://assignment-checker-frontend.vercel.app/
+- 🌐 Live Demo: https://assignment-checker-frontend.vercel.app/
+- 🎨 Frontend Repository: https://github.com/shaikakhila26/assignment-checker-frontend
+- ⚙️ Backend Repository: https://github.com/shaikakhila26/assignment-checker-backend
 
+  
 ## 🚀 Features
 
 ### 👨‍🏫 Teacher Features
@@ -21,8 +22,9 @@ Built with React, Vite, and Tailwind CSS, the platform provides an intuitive and
 - Create assignments with deadlines
 - Add questions and model answers
 - Review student submissions
-- AI-assisted assignment evaluation
-- Plagiarism detection
+- AI-powered semantic answer evaluation
+- Automated score generation based on model answers
+- Intelligent plagiarism detection
 - Release results instantly or schedule publication
 - Track classroom performance analytics
 - Search and filter submissions
@@ -65,6 +67,15 @@ Built with React, Vite, and Tailwind CSS, the platform provides an intuitive and
 - Recharts
 - React Hot Toast
 - React Icons
+
+### Backend
+
+- FastAPI
+- Python
+- JWT Authentication
+- Supabase / Database
+- AI Evaluation Engine
+- REST APIs
 
 ### Development Tools
 
@@ -114,6 +125,7 @@ src/
 
 ```bash
 git clone https://github.com/shaikakhila26/assignment-checker-frontend.git
+cd assignment-checker-frontend
 ```
 
 ### 2. Install Dependencies
@@ -217,6 +229,18 @@ src/services/api.js
 
 ---
 
+## 💡 What Makes Gradient Unique?
+
+- AI-powered semantic answer evaluation
+- Automated grading based on model answers
+- Intelligent plagiarism detection
+- Role-based authentication for teachers and students
+- Classroom-based assignment management
+- Real-time analytics and performance tracking
+- Responsive and modern user interface
+
+---
+
 ## 🚀 Future Enhancements
 
 - PDF Assignment Uploads
@@ -265,13 +289,13 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Shaik Akhila**
 
 GitHub: https://github.com/shaikakhila26
 
 LinkedIn: https://www.linkedin.com/in/akhila-shaik-8100b2344/
 
-Email: akhilashaik2605@example.com
+Email: [akhilashaik2605@gmail.com](mailto:akhilashaik2605@gmail.com)
 
 ---
 
